@@ -1,1 +1,9 @@
+// RoadWeaver-Rust
+// Основа мода дорог и мостов для Starling
 
+use mod_api::*;
+
+#[no_mangle]
+pub extern "C" fn mod_init() {
+    // Инициализация RoadWeaver
+}
